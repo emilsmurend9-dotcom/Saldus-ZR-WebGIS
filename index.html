@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Saldus ZR - Ēku statistika</title>
+
+    <link rel="stylesheet"
+          href="https://js.arcgis.com/4.32/esri/themes/light/main.css">
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://js.arcgis.com/4.32/"></script>
+    <script defer src="app.js"></script>
+</head>
+
+<body>
+    <header>
+        <h1>Saldus ZR - Ēku statistika</h1>
+    </header>
+
+    <div id="statistics">
+        <div class="stat">
+            <h3>Ēku skaits</h3>
+            <span id="buildingCount">0</span>
+        </div>
+
+        <div class="stat">
+            <h3>Kopējā ēku platība (m²)</h3>
+            <span id="totalArea">0</span>
+        </div>
+
+        <div class="stat">
+            <h3>Vidējā ēku platība (m²)</h3>
+            <span id="averageArea">0</span>
+        </div>
+    </div>
+
+    <div id="viewDiv"></div>
+</body>
+</html>
